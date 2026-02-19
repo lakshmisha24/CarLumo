@@ -1,0 +1,10 @@
+{
+    "venvPath": "backend",
+    "venv": "venv",
+    "extraPaths": [
+        "backend"
+    ],
+    "pythonPlatform": "Windows",
+    "reportMissingImports": "none",
+    "reportMissingModuleSource": "none"
+}
